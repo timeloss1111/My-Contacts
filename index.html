@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD AMIR HAMZA Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 85%;
+            max-width: 350px;
+            padding: 40px 20px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* গোল আইকন এরিয়া */
+        .round-icon {
+            width: 110px;
+            height: 110px;
+            margin: 0 auto 20px;
+            border-radius: 50%; /* পুরোপুরি গোল করার জন্য */
+            border: 5px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            background: #ddd; /* ছবি না থাকলে এই রঙ দেখাবে */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .round-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* ছবি গোল ফ্রেমের সাথে মানিয়ে যাবে */
+        }
+
+        h1 {
+            font-size: 22px;
+            color: #333;
+            text-transform: uppercase; /* বড় হাতের অক্ষর */
+            letter-spacing: 1.5px;
+            margin-bottom: 30px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s ease;
+        }
+
+        .link-item i {
+            margin-right: 12px;
+            font-size: 20px;
+        }
+
+        .facebook { background: #1877F2; }
+        .youtube { background: #FF0000; }
+        .whatsapp { background: #25D366; }
+
+        .link-item:hover {
+            transform: translateY(-3px);
+            filter: contrast(1.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="round-icon">
+            <img src="my_icon.jpg" alt=> 
+        </div>
+
+        <h1>MD AMIR HAMZA</h1>
+
+        <a href="https://www.facebook.com/share/17WF5xU4zY/" target="_blank" class="link-item facebook">
+            <i class="fab fa-facebook-f"></i> MY FACEBOOK
+        </a>
+
+        <a href="https://youtube.com/@vstore-s5x?si=TehLSoUAi5eFIo-b" target="_blank" class="link-item youtube">
+            <i class="fab fa-youtube"></i> MY YOUTUBE
+        </a>
+
+        <a href="https://whatsapp.com/dl/" target="_blank" class="link-item whatsapp">
+            <i class="fab fa-whatsapp"></i> MY WHATSAPP
+        </a>
+    </div>
+
+</body>
+</html>
